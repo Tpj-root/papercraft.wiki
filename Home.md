@@ -1,6 +1,42 @@
 Welcome to the papercraft wiki!
 
 
+
+
+
+```
+git clone "https://github.com/osresearch/papercraft"
+cd papercraft/
+make
+
+
+cat test2.stl | ./unfold > test2.svg
+cat test3.stl | ./unfold > test3.svg
+cat mobius-raw.stl | ./unfold > mobius-raw.svg
+```
+
+
+
+
+```
+./hiddenwire --no-hidden --prune 1 -v < bunny.stl --camera 400,60,-600 --lookat 450,0,-800 --up 0,1,0 --fov 20 > testing.svg
+https://github.com/osresearch/papercraft/issues/5
+
+```
+
+./hiddenwire --no-hiddenwire --prune 1 -v --camera 400,60,-600 --lookat 450,0,-800 --up 0,1,0 --fov 20 < test2.stl > testing.svg
+
+**Retained 0 triangles, rejected 178 behind, 0 offscreen, 0 backface, 0 small**
+
+Meaning:
+
+All 178 triangles in test2.stl were rejected because they are behind the camera.
+
+
+./hiddenwire --no-hiddenwire -v --camera 0,0,-1000 --lookat 0,0,0 --up 0,1,0 --fov 30 < test2.stl > test.svg
+
+
+
 **Help**
 
 
