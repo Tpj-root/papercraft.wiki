@@ -221,5 +221,11 @@ https://www.nycresistor.com/2012/02/27/laser-slicing/
 https://github.com/nophead/Skeinforge50plus/blob/master/skeinforge_application/skeinforge.py
 https://github.com/makerbot/ReplicatorG
 https://groups.google.com/g/makerbot
+
+
+
+https://code.google.com/archive/p/replicatorg/downloads
+https://github.com/makerbot/ReplicatorG
+https://groups.google.com/g/makerbot
 ```
 
