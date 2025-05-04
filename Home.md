@@ -3,6 +3,17 @@ Welcome to the papercraft wiki!
 
 
 
+corners
+hiddenwire
+wireframe
+unfold
+stl-convert
+faces
+
+
+
+
+
 
 ```
 git clone "https://github.com/osresearch/papercraft"
@@ -127,6 +138,42 @@ Right | 1000, 0, 0 | 0, 0, 0 | 0, 1, 0 | 30 | Camera is on the right, looking at
 </li>
 </ol>
 <p>These settings will give you the six basic orthogonal views of your model.</p></body></html>
+
+
+
+
+
+
+
+**Extra**
+
+
+
+**corners**
+
+```
+cnc@debian:~/Desktop/BUILD_2/papercraft$ ./corners --help
+./corners: unrecognized option '--help'
+Usage: corners [options] -I stl-binary.stl > corners.scad
+Options:
+ -v | --verbose      Enable verbosity
+ -i | --inset N      Inset mm
+ -r | --radius N     Hole radius mm
+ -I | --input file   Read binary STL from file
+ -O | --output file  Write SVG to file
+ -m | --model        Generate a 3D model instead of corners
+
+cnc@debian:~/Desktop/BUILD_2/papercraft$ 
+
+
+
+
+./corners -I test2.stl > test2_corner.scad
+
+```
+
+
+
 
 
 
