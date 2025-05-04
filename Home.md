@@ -210,3 +210,16 @@ https://addam.github.io/Export-Paper-Model-from-Blender/
 https://archive.blender.org/wiki/2015/index.php/Extensions:2.6/Py/Scripts/Object/Convert_to_Armature/
 
 ```
+
+
+
+**Source**
+
+
+```
+https://www.nycresistor.com/2012/02/27/laser-slicing/
+https://github.com/nophead/Skeinforge50plus/blob/master/skeinforge_application/skeinforge.py
+https://github.com/makerbot/ReplicatorG
+https://groups.google.com/g/makerbot
+```
+
