@@ -187,6 +187,12 @@ cnc@debian:~/Desktop/BUILD_2/papercraft$
 
 
 ```
+https://trmm.net/Unfolding_STL/
+https://trmm.net/Wireframe/
+https://trmm.net/Category:3D_Printing/
+https://www.nycresistor.com/2012/02/27/laser-slicing/
+
+
 
 https://drububu.com/miscellaneous/papercraft/index.html
 https://hackaday.com/2018/12/27/when-unfolding-an-stl-in-software-math-isnt-the-tricky-part/
